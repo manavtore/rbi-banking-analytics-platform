@@ -1,0 +1,251 @@
+branch_id,bank_name,bank_type,state,district_tier,ifsc_prefix,established_year,is_scheduled_bank
+BR0001,Suraksha Finance Bank,Small Finance Bank,Rajasthan,Rural,SURA0001,1979,True
+BR0002,Jan Sahakari Bank,Cooperative Bank,Telangana,Semi-Urban,JAN0002,2011,True
+BR0003,Vertex Bank,Private Sector Bank,  maharashtra ,Rural,VERT0003,2012,True
+BR0004,Meridian Bank,Private Sector Bank,Rajasthan,Semi-Urban,MERI0004,1985,True
+BR0005,Nova Small Finance Bank,Small Finance Bank,Kerala,Semi-Urban,NOVA0005,2008,False
+BR0006,Sahakari Nagrik Bank,Cooperative Bank,KARNATAKA,Metro,SAHA0006,2012,True
+BR0007,Union Trust Bank,Public Sector Bank,Karnataka,Semi-Urban,UNIO0007,2019,False
+BR0008,Meridian Bank,Private Sector Bank,Odisha,Urban,MERI0008,1850,True
+BR0009,Bharat Grameen Bank,Public Sector Bank,Delhi,Urban,BHAR0009,2002,True
+BR0010,Suraksha Finance Bank,Small Finance Bank,Kerala,Urban,SURA0010,2008,True
+BR0011,Suraksha Finance Bank,Small Finance Bank,Gujarat,Urban,SURA0011,1986,True
+BR0012,Bharat Grameen Bank,Public Sector Bank,Madhya Pradesh,Semi-Urban,BHAR0012,1975,True
+BR0013,Krishi Gramin Bank,Regional Rural Bank,Telangana,Urban,KRIS0013,1999,True
+BR0014,Union Trust Bank,Public Sector Bank,Rajasthan,Urban,UNIO0014,2007,True
+BR0015,Suraksha Finance Bank,Small Finance Bank,Kerala,Semi-Urban,SURA0015,1979,True
+BR0016,Union Trust Bank,Public Sector Bank,Gujarat,Urban,UNIO0016,1995,True
+BR0017,Sahakari Nagrik Bank,Cooperative Bank,Tamil Nadu,Metro,SAHA0017,2016,True
+BR0018,Krishi Gramin Bank,Regional Rural Bank,Uttar Pradesh,Semi-Urban,KRIS0018,2001,True
+BR0019,Vertex Bank,Private Sector Bank,Madhya Pradesh,Metro,VERT0019,1991,True
+BR0020,Krishi Gramin Bank,Regional Rural Bank,Bihar,Metro,KRIS0020,1997,True
+BR0021,Union Trust Bank,Public Sector Bank,Bihar,Urban,UNIO0021,1982,True
+BR0022,Uttar Kshetriya Bank,Regional Rural Bank,Kerala,Metro,UTTA0022,1992,True
+BR0023,Sahakari Nagrik Bank,Cooperative Bank,Odisha,Semi-Urban,SAHA0023,1996,False
+BR0024,Nova Small Finance Bank,Small Finance Bank,Tamil Nadu,Urban,NOVA0024,2009,True
+BR0025,Union Trust Bank,Public Sector Bank,Odisha,Urban,UNIO0025,2008,True
+BR0026,Apex Commercial Bank,Private Sector Bank,Punjab,Rural,APEX0026,1983,True
+BR0027,Uttar Kshetriya Bank,Regional Rural Bank,Rajasthan,Semi-Urban,UTTA0027,1981,True
+BR0028,Union Trust Bank,Public Sector Bank,Telangana,Metro,UNIO0028,1994,True
+BR0029,Meridian Bank,Private Sector Bank,Karnataka,Metro,MERI0029,1983,True
+BR0030,Jan Sahakari Bank,Cooperative Bank,Assam,Urban,JAN0030,2002,True
+BR0031,State Bank of Bharat,Public Sector Bank,Assam,Urban,STAT0031,1997,True
+BR0032,Meridian Bank,Private Sector Bank,Bihar,Rural,MERI0032,1998,True
+BR0033,Zenith Financial Bank,Private Sector Bank,West Bengal,Urban,ZENI0033,2001,True
+BR0034,Union Trust Bank,Public Sector Bank,Gujarat,Rural,UNIO0034,2014,True
+BR0035,Apex Commercial Bank,Private Sector Bank,Uttar Pradesh,Semi-Urban,APEX0035,1980,True
+BR0036,Krishi Gramin Bank,Regional Rural Bank,Assam,Metro,KRIS0036,2011,False
+BR0037,National Bank of India,Public Sector Bank,Maharashtra,Semi-Urban,NATI0037,2001,True
+BR0038,Nova Small Finance Bank,Small Finance Bank,Assam,Rural,NOVA0038,1990,True
+BR0039,Zenith Financial Bank,Private Sector Bank,Tamil Nadu,Rural,ZENI0039,1983,True
+BR0040,Horizon Private Bank,Private Sector Bank,Assam,Rural,HORI0040,2022,True
+BR0041,Sahakari Nagrik Bank,Cooperative Bank,Odisha,Semi-Urban,SAHA0041,1997,True
+BR0042,Krishi Gramin Bank,Regional Rural Bank,Rajasthan,Metro,KRIS0042,1992,True
+BR0043,State Bank of Bharat,Public Sector Bank,Assam,Urban,STAT0043,1976,True
+BR0044,State Bank of Bharat,Public Sector Bank,Telangana,Semi-Urban,STAT0044,1983,True
+BR0045,National Bank of India,Public Sector Bank,West Bengal,Semi-Urban,NATI0045,1990,True
+BR0046,Central Federal Bank,Public Sector Bank,Assam,Urban,CENT0046,1975,True
+BR0047,Dakshin Rural Bank,Regional Rural Bank,Uttar Pradesh,Semi-Urban,DAKS0047,2019,True
+BR0048,Bharat Grameen Bank,Public Sector Bank,Madhya Pradesh,Semi-Urban,BHAR0048,2013,True
+BR0049,Union Trust Bank,Public Sector Bank,Uttar Pradesh,Rural,UNIO0049,1978,True
+BR0050,Apex Commercial Bank,Private Sector Bank,Delhi,Rural,APEX0050,2006,True
+BR0051,Sahakari Nagrik Bank,Cooperative Bank,Maharashtra,Semi-Urban,SAHA0051,1982,True
+BR0052,Bharat Grameen Bank,Public Sector Bank,Telangana,Rural,BHAR0052,1995,True
+BR0053,Jan Sahakari Bank,Cooperative Bank,Madhya Pradesh,Urban,JAN0053,2005,True
+BR0054,Bharat Grameen Bank,Public Sector Bank,West Bengal,Semi-Urban,BHAR0054,2014,True
+BR0055,Meridian Bank,Private Sector Bank,Kerala,Rural,MERI0055,2011,True
+BR0056,Meridian Bank,Private Sector Bank,Odisha,Semi-Urban,MERI0056,1995,True
+BR0057,Vertex Bank,Private Sector Bank,Tamil Nadu,Urban,VERT0057,2022,True
+BR0058,Bharat Grameen Bank,Public Sector Bank,Odisha,Semi-Urban,BHAR0058,1978,True
+BR0059,Nova Small Finance Bank,Small Finance Bank,West Bengal,Metro,NOVA0059,2018,True
+BR0060,Central Federal Bank,Public Sector Bank,Punjab,Metro,CENT0060,1982,True
+BR0061,State Bank of Bharat,Public Sector Bank,Karnataka,Metro,STAT0061,1995,True
+BR0062,Vertex Bank,Private Sector Bank,Madhya Pradesh,Semi-Urban,VERT0062,1990,True
+BR0063,Jan Sahakari Bank,Cooperative Bank,Maharashtra,Metro,JAN0063,2017,True
+BR0064,Apex Commercial Bank,Private Sector Bank,Assam,Metro,APEX0064,1994,True
+BR0065,Zenith Financial Bank,Private Sector Bank,Uttar Pradesh,Rural,ZENI0065,1980,False
+BR0066,State Bank of Bharat,Public Sector Bank,Madhya Pradesh,Rural,STAT0066,2015,False
+BR0067,Suraksha Finance Bank,Small Finance Bank,Telangana,Semi-Urban,SURA0067,2004,True
+BR0068,Meridian Bank,Private Sector Bank,West Bengal,Rural,MERI0068,1999,True
+BR0069,Meridian Bank,Private Sector Bank,Kerala,Urban,MERI0069,1977,True
+BR0070,Horizon Private Bank,Private Sector Bank,Kerala,Urban,HORI0070,1986,True
+BR0071,Vertex Bank,Private Sector Bank,Gujarat,Semi-Urban,VERT0071,1986,False
+BR0072,Sahakari Nagrik Bank,Cooperative Bank,Madhya Pradesh,Urban,SAHA0072,1998,True
+BR0073,Sahakari Nagrik Bank,Cooperative Bank,Kerala,Rural,SAHA0073,2001,True
+BR0074,Union Trust Bank,Public Sector Bank,Karnataka,Urban,UNIO0074,2010,True
+BR0075,Jan Sahakari Bank,Cooperative Bank,Uttar Pradesh,Semi-Urban,JAN0075,2005,True
+BR0076,State Bank of Bharat,Public Sector Bank,Delhi,Metro,STAT0076,2019,False
+BR0077,Nova Small Finance Bank,Small Finance Bank,Punjab,Semi-Urban,NOVA0077,2022,False
+BR0078,Bharat Grameen Bank,Public Sector Bank,Bihar,Metro,BHAR0078,2003,True
+BR0079,State Bank of Bharat,Public Sector Bank,Punjab,Semi-Urban,STAT0079,1997,True
+BR0080,Nova Small Finance Bank,Small Finance Bank,Odisha,Urban,NOVA0080,2013,True
+BR0081,Jan Sahakari Bank,Cooperative Bank,Uttar Pradesh,Metro,JAN0081,2009,True
+BR0082,Horizon Private Bank,Private Sector Bank,Odisha,Semi-Urban,HORI0082,2012,True
+BR0083,Jan Sahakari Bank,Cooperative Bank,Telangana,Urban,JAN0083,2013,True
+BR0084,National Bank of India,Public Sector Bank,Assam,Rural,NATI0084,1982,True
+BR0085,Horizon Private Bank,Private Sector Bank,Bihar,Semi-Urban,HORI0085,2020,True
+BR0086,Zenith Financial Bank,Private Sector Bank,Karnataka,Rural,ZENI0086,1993,True
+BR0087,Sahakari Nagrik Bank,Cooperative Bank,Uttar Pradesh,Rural,SAHA0087,2017,True
+BR0088,Meridian Bank,Private Sector Bank,Maharashtra,Metro,MERI0088,2007,True
+BR0089,Nova Small Finance Bank,Small Finance Bank,West Bengal,Urban,NOVA0089,1990,True
+BR0090,Sahakari Nagrik Bank,Cooperative Bank,Telangana,Metro,SAHA0090,2012,False
+BR0091,Jan Sahakari Bank,Cooperative Bank,West Bengal,Rural,JAN0091,1977,False
+BR0092,Krishi Gramin Bank,Regional Rural Bank,Karnataka,Metro,KRIS0092,2006,True
+BR0093,National Bank of India,Public Sector Bank,Tamil Nadu,Metro,NATI0093,2016,True
+BR0094,Jan Sahakari Bank,Cooperative Bank,West Bengal,Metro,JAN0094,2006,True
+BR0095,Central Federal Bank,Public Sector Bank,Kerala,Rural,CENT0095,2021,True
+BR0096,National Bank of India,Public Sector Bank,Bihar,Rural,NATI0096,2013,True
+BR0097,Dakshin Rural Bank,Regional Rural Bank,Madhya Pradesh,Metro,DAKS0097,1996,True
+BR0098,Apex Commercial Bank,Private Sector Bank,Punjab,Semi-Urban,APEX0098,2010,True
+BR0099,Central Federal Bank,Public Sector Bank,Telangana,Metro,CENT0099,1975,True
+BR0100,Sahakari Nagrik Bank,Cooperative Bank,Telangana,Metro,SAHA0100,2004,True
+BR0101,National Bank of India,Public Sector Bank,Odisha,Semi-Urban,NATI0101,1994,True
+BR0102,State Bank of Bharat,Public Sector Bank,Gujarat,Urban,STAT0102,2022,True
+BR0103,Dakshin Rural Bank,Regional Rural Bank,Punjab,Metro,DAKS0103,1986,True
+BR0104,Zenith Financial Bank,Private Sector Bank,Punjab,Semi-Urban,ZENI0104,2008,False
+BR0105,Union Trust Bank,Public Sector Bank,Delhi,Urban,UNIO0105,2018,True
+BR0106,Union Trust Bank,Public Sector Bank,Assam,Urban,UNIO0106,1988,True
+BR0107,Vertex Bank,Private Sector Bank,Kerala,Urban,VERT0107,1982,True
+BR0108,Vertex Bank,Private Sector Bank,Kerala,Metro,VERT0108,1990,True
+BR0109,Horizon Private Bank,Private Sector Bank,Tamil Nadu,Semi-Urban,HORI0109,1991,True
+BR0110,Uttar Kshetriya Bank,Regional Rural Bank,Punjab,Urban,UTTA0110,2006,True
+BR0111,Horizon Private Bank,Private Sector Bank,Rajasthan,Semi-Urban,HORI0111,2000,True
+BR0112,Uttar Kshetriya Bank,Regional Rural Bank,Punjab,Rural,UTTA0112,2017,True
+BR0113,Apex Commercial Bank,Private Sector Bank,Telangana,Urban,APEX0113,1999,True
+BR0114,Central Federal Bank,Public Sector Bank,Maharashtra,Rural,CENT0114,1978,True
+BR0115,Union Trust Bank,Public Sector Bank,Gujarat,Metro,UNIO0115,2010,True
+BR0116,National Bank of India,Public Sector Bank,Rajasthan,Rural,NATI0116,2014,True
+BR0117,National Bank of India,Public Sector Bank,Kerala,Metro,NATI0117,1999,False
+BR0118,Sahakari Nagrik Bank,Cooperative Bank,Rajasthan,Urban,SAHA0118,2012,True
+BR0119,Dakshin Rural Bank,Regional Rural Bank,Gujarat,Semi-Urban,DAKS0119,1991,True
+BR0120,Horizon Private Bank,Private Sector Bank,Delhi,Metro,HORI0120,1982,True
+BR0121,Jan Sahakari Bank,Cooperative Bank,Punjab,Rural,JAN0121,2013,True
+BR0122,Zenith Financial Bank,Private Sector Bank,Madhya Pradesh,Metro,ZENI0122,1993,True
+BR0123,Vertex Bank,Private Sector Bank,Delhi,Metro,VERT0123,1989,False
+BR0124,State Bank of Bharat,Public Sector Bank,Kerala,Urban,STAT0124,1986,True
+BR0125,Meridian Bank,Private Sector Bank,Delhi,Metro,MERI0125,1987,True
+BR0126,Krishi Gramin Bank,Regional Rural Bank,Punjab,Semi-Urban,KRIS0126,2006,True
+BR0127,Bharat Grameen Bank,Public Sector Bank,Gujarat,Semi-Urban,BHAR0127,2017,True
+BR0128,Apex Commercial Bank,Private Sector Bank,Delhi,Rural,APEX0128,2011,True
+BR0129,Sahakari Nagrik Bank,Cooperative Bank,Punjab,Rural,SAHA0129,1993,True
+BR0130,Apex Commercial Bank,Private Sector Bank,Delhi,Urban,APEX0130,1980,False
+BR0131,Uttar Kshetriya Bank,Regional Rural Bank,Karnataka,Urban,UTTA0131,1990,True
+BR0132,Sahakari Nagrik Bank,Cooperative Bank,Bihar,Urban,SAHA0132,1996,True
+BR0133,Union Trust Bank,Public Sector Bank,West Bengal,Semi-Urban,UNIO0133,2000,False
+BR0134,Uttar Kshetriya Bank,Regional Rural Bank,Odisha,Semi-Urban,UTTA0134,1997,False
+BR0135,Krishi Gramin Bank,Regional Rural Bank,Assam,Semi-Urban,KRIS0135,1997,True
+BR0136,Dakshin Rural Bank,Regional Rural Bank,Madhya Pradesh,Semi-Urban,DAKS0136,1996,True
+BR0137,Sahakari Nagrik Bank,Cooperative Bank,Assam,Urban,SAHA0137,2014,True
+BR0138,Meridian Bank,Private Sector Bank,Maharashtra,Metro,MERI0138,1980,True
+BR0139,Zenith Financial Bank,Private Sector Bank,Assam,Urban,ZENI0139,1990,True
+BR0140,Suraksha Finance Bank,Small Finance Bank,Kerala,Semi-Urban,SURA0140,1979,True
+BR0141,Sahakari Nagrik Bank,Cooperative Bank,Madhya Pradesh,Metro,SAHA0141,1977,True
+BR0142,National Bank of India,Public Sector Bank,Odisha,Semi-Urban,NATI0142,2007,True
+BR0143,Jan Sahakari Bank,Cooperative Bank,Telangana,Rural,JAN0143,1993,True
+BR0144,Krishi Gramin Bank,Regional Rural Bank,Tamil Nadu,Metro,KRIS0144,2016,True
+BR0145,Uttar Kshetriya Bank,Regional Rural Bank,Maharashtra,Urban,UTTA0145,2008,True
+BR0146,Central Federal Bank,Public Sector Bank,Rajasthan,Urban,CENT0146,2015,True
+BR0147,Bharat Grameen Bank,Public Sector Bank,Punjab,Urban,BHAR0147,1980,True
+BR0148,National Bank of India,Public Sector Bank,Bihar,Urban,NATI0148,1979,True
+BR0149,Suraksha Finance Bank,Small Finance Bank,Assam,Urban,SURA0149,2012,True
+BR0150,Vertex Bank,Private Sector Bank,Karnataka,Semi-Urban,VERT0150,2022,True
+BR0151,Vertex Bank,Private Sector Bank,Odisha,Urban,VERT0151,1991,True
+BR0152,State Bank of Bharat,Public Sector Bank,Gujarat,Metro,STAT0152,1984,True
+BR0153,Dakshin Rural Bank,Regional Rural Bank,Gujarat,Urban,DAKS0153,2017,True
+BR0154,Zenith Financial Bank,Private Sector Bank,Assam,Rural,ZENI0154,1988,True
+BR0155,Zenith Financial Bank,Private Sector Bank,Odisha,Semi-Urban,ZENI0155,2022,True
+BR0156,Dakshin Rural Bank,Regional Rural Bank,Maharashtra,Urban,DAKS0156,1989,True
+BR0157,National Bank of India,Public Sector Bank,Odisha,Urban,NATI0157,1977,True
+BR0158,Suraksha Finance Bank,Small Finance Bank,Kerala,Urban,SURA0158,1996,False
+BR0159,Krishi Gramin Bank,Regional Rural Bank,Madhya Pradesh,Rural,KRIS0159,1987,True
+BR0160,Meridian Bank,Private Sector Bank,West Bengal,Semi-Urban,MERI0160,1979,False
+BR0161,Zenith Financial Bank,Private Sector Bank,Rajasthan,Metro,ZENI0161,2020,True
+BR0162,Central Federal Bank,Public Sector Bank,Maharashtra,Metro,CENT0162,1986,True
+BR0163,Meridian Bank,Private Sector Bank,West Bengal,Metro,MERI0163,2015,True
+BR0164,State Bank of Bharat,Public Sector Bank,Odisha,Urban,STAT0164,2008,True
+BR0165,Apex Commercial Bank,Private Sector Bank,Rajasthan,Metro,APEX0165,1988,True
+BR0166,State Bank of Bharat,Public Sector Bank,Uttar Pradesh,Urban,STAT0166,1999,True
+BR0167,Vertex Bank,Private Sector Bank,Telangana,Rural,VERT0167,2000,True
+BR0168,National Bank of India,Public Sector Bank,Odisha,Semi-Urban,NATI0168,1998,True
+BR0169,Apex Commercial Bank,Private Sector Bank,Odisha,Metro,APEX0169,1998,True
+BR0170,Union Trust Bank,Public Sector Bank,Kerala,Metro,UNIO0170,1977,False
+BR0171,Central Federal Bank,Public Sector Bank,Karnataka,Metro,CENT0171,1982,True
+BR0172,State Bank of Bharat,Public Sector Bank,Uttar Pradesh,Semi-Urban,STAT0172,2002,True
+BR0173,National Bank of India,Public Sector Bank,Madhya Pradesh,Semi-Urban,NATI0173,1996,True
+BR0174,Sahakari Nagrik Bank,Cooperative Bank,West Bengal,Rural,SAHA0174,1987,True
+BR0175,Zenith Financial Bank,Private Sector Bank,Assam,Urban,ZENI0175,2010,True
+BR0176,Suraksha Finance Bank,Small Finance Bank,Uttar Pradesh,Urban,SURA0176,2003,True
+BR0177,Central Federal Bank,Public Sector Bank,Uttar Pradesh,Metro,CENT0177,2010,True
+BR0178,National Bank of India,Public Sector Bank,Kerala,Semi-Urban,NATI0178,2009,True
+BR0179,State Bank of Bharat,Public Sector Bank,Odisha,Semi-Urban,STAT0179,1986,True
+BR0180,Krishi Gramin Bank,Regional Rural Bank,Maharashtra,Semi-Urban,KRIS0180,1983,False
+BR0181,Central Federal Bank,Public Sector Bank,Maharashtra,Rural,CENT0181,2002,True
+BR0182,Jan Sahakari Bank,Cooperative Bank,Uttar Pradesh,Semi-Urban,JAN0182,2017,True
+BR0183,Bharat Grameen Bank,Public Sector Bank,Maharashtra,Semi-Urban,BHAR0183,1981,True
+BR0184,Nova Small Finance Bank,Small Finance Bank,Karnataka,Semi-Urban,NOVA0184,1975,True
+BR0185,Jan Sahakari Bank,Cooperative Bank,Tamil Nadu,Semi-Urban,JAN0185,1983,True
+BR0186,Uttar Kshetriya Bank,Regional Rural Bank,Delhi,Semi-Urban,UTTA0186,2009,True
+BR0187,Sahakari Nagrik Bank,Cooperative Bank,Rajasthan,Semi-Urban,SAHA0187,2020,True
+BR0188,Horizon Private Bank,Private Sector Bank,Rajasthan,Metro,HORI0188,1994,True
+BR0189,Horizon Private Bank,Private Sector Bank,Bihar,Metro,HORI0189,1992,True
+BR0190,Central Federal Bank,Public Sector Bank,Odisha,Rural,CENT0190,2016,True
+BR0191,Zenith Financial Bank,Private Sector Bank,Telangana,Rural,ZENI0191,2006,True
+BR0192,Nova Small Finance Bank,Small Finance Bank,Kerala,Semi-Urban,NOVA0192,2010,True
+BR0193,Bharat Grameen Bank,Public Sector Bank,Odisha,Rural,BHAR0193,2016,True
+BR0194,Bharat Grameen Bank,Public Sector Bank,Rajasthan,Metro,BHAR0194,2010,False
+BR0195,Zenith Financial Bank,Private Sector Bank,Bihar,Rural,ZENI0195,2005,True
+BR0196,Apex Commercial Bank,Private Sector Bank,Punjab,Urban,APEX0196,2002,True
+BR0197,Jan Sahakari Bank,Cooperative Bank,Delhi,Metro,JAN0197,1991,True
+BR0198,National Bank of India,Public Sector Bank,West Bengal,Semi-Urban,NATI0198,1982,True
+BR0199,Jan Sahakari Bank,Cooperative Bank,Tamil Nadu,Metro,JAN0199,1997,True
+BR0200,Bharat Grameen Bank,Public Sector Bank,Delhi,Metro,BHAR0200,1984,True
+BR0201,Vertex Bank,Private Sector Bank,Tamil Nadu,Metro,VERT0201,1975,False
+BR0202,Uttar Kshetriya Bank,Regional Rural Bank,Bihar,Metro,UTTA0202,1998,True
+BR0203,National Bank of India,Public Sector Bank,Telangana,Rural,NATI0203,2012,False
+BR0204,Jan Sahakari Bank,Cooperative Bank,Gujarat,Metro,JAN0204,2020,True
+BR0205,National Bank of India,Public Sector Bank,Punjab,Metro,NATI0205,2014,True
+BR0206,Zenith Financial Bank,Private Sector Bank,Delhi,Urban,ZENI0206,1982,True
+BR0207,Sahakari Nagrik Bank,Cooperative Bank,Punjab,Semi-Urban,SAHA0207,2010,True
+BR0208,Apex Commercial Bank,Private Sector Bank,Uttar Pradesh,Semi-Urban,APEX0208,2011,True
+BR0209,Sahakari Nagrik Bank,Cooperative Bank,Uttar Pradesh,Rural,SAHA0209,2009,True
+BR0210,Sahakari Nagrik Bank,Cooperative Bank,Kerala,Urban,SAHA0210,1983,True
+BR0211,Central Federal Bank,Public Sector Bank,Bihar,Rural,CENT0211,2002,True
+BR0212,Zenith Financial Bank,Private Sector Bank,Bihar,Urban,ZENI0212,1986,True
+BR0213,Sahakari Nagrik Bank,Cooperative Bank,Odisha,Semi-Urban,SAHA0213,1990,True
+BR0214,Vertex Bank,Private Sector Bank,Gujarat,Urban,VERT0214,2000,True
+BR0215,State Bank of Bharat,Public Sector Bank,Assam,Urban,STAT0215,2015,True
+BR0216,Zenith Financial Bank,Private Sector Bank,Assam,Urban,ZENI0216,1984,True
+BR0217,State Bank of Bharat,Public Sector Bank,Odisha,Urban,STAT0217,2018,True
+BR0218,Meridian Bank,Private Sector Bank,Delhi,Metro,MERI0218,2000,False
+BR0219,Suraksha Finance Bank,Small Finance Bank,Telangana,Urban,SURA0219,2015,False
+BR0220,Horizon Private Bank,Private Sector Bank,Punjab,Urban,HORI0220,1977,True
+BR0221,Krishi Gramin Bank,Regional Rural Bank,Telangana,Semi-Urban,KRIS0221,2014,False
+BR0222,Apex Commercial Bank,Private Sector Bank,West Bengal,Metro,APEX0222,2005,False
+BR0223,Central Federal Bank,Public Sector Bank,Maharashtra,Urban,CENT0223,2013,True
+BR0224,Krishi Gramin Bank,Regional Rural Bank,Delhi,Rural,KRIS0224,1993,True
+BR0225,Dakshin Rural Bank,Regional Rural Bank,Rajasthan,Semi-Urban,DAKS0225,2006,True
+BR0226,Jan Sahakari Bank,Cooperative Bank,Delhi,Metro,JAN0226,1991,True
+BR0227,Jan Sahakari Bank,Cooperative Bank,Maharashtra,Urban,JAN0227,1988,True
+BR0228,Jan Sahakari Bank,Cooperative Bank,Rajasthan,Semi-Urban,JAN0228,2000,True
+BR0229,Jan Sahakari Bank,Cooperative Bank,Gujarat,Semi-Urban,JAN0229,1993,True
+BR0230,Uttar Kshetriya Bank,Regional Rural Bank,Punjab,Rural,UTTA0230,1999,True
+BR0231,Uttar Kshetriya Bank,Regional Rural Bank,Gujarat,Urban,UTTA0231,1997,True
+BR0232,Union Trust Bank,Public Sector Bank,West Bengal,Semi-Urban,UNIO0232,2007,True
+BR0233,Central Federal Bank,Public Sector Bank,West Bengal,Metro,CENT0233,1982,True
+BR0234,Bharat Grameen Bank,Public Sector Bank,Odisha,Metro,BHAR0234,2007,True
+BR0235,National Bank of India,Public Sector Bank,West Bengal,Semi-Urban,NATI0235,2018,True
+BR0236,Zenith Financial Bank,Private Sector Bank,Punjab,Rural,ZENI0236,2008,True
+BR0237,National Bank of India,Public Sector Bank,Kerala,Urban,NATI0237,2009,True
+BR0238,Dakshin Rural Bank,Regional Rural Bank,Punjab,Urban,DAKS0238,1976,True
+BR0239,Apex Commercial Bank,Private Sector Bank,Rajasthan,Rural,APEX0239,2015,True
+BR0240,Zenith Financial Bank,Private Sector Bank,Bihar,Semi-Urban,ZENI0240,1998,True
+BR0241,Union Trust Bank,Public Sector Bank,Odisha,Rural,UNIO0241,1990,False
+BR0242,Suraksha Finance Bank,Small Finance Bank,Assam,Semi-Urban,SURA0242,2011,True
+BR0243,Meridian Bank,Private Sector Bank,Tamil Nadu,Semi-Urban,MERI0243,2005,True
+BR0244,Apex Commercial Bank,Private Sector Bank,Gujarat,Urban,APEX0244,1994,True
+BR0245,Jan Sahakari Bank,Cooperative Bank,Karnataka,Metro,JAN0245,1976,True
+BR0246,Nova Small Finance Bank,Small Finance Bank,Tamil Nadu,Semi-Urban,NOVA0246,1981,True
+BR0247,Vertex Bank,Private Sector Bank,Assam,Metro,VERT0247,2020,True
+BR0248,Horizon Private Bank,Private Sector Bank,Odisha,Rural,HORI0248,2019,True
+BR0249,Union Trust Bank,Public Sector Bank,Telangana,Urban,UNIO0249,1997,True
+BR0250,Central Federal Bank,Public Sector Bank,Bihar,Metro,CENT0250,2014,True
